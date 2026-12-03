@@ -26,8 +26,8 @@ Paths inside fenced code blocks are not checked.
 Needs Python 3.8 or newer. No other packages.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/claudemd-check
-cd claudemd-check
+git clone https://github.com/ahmedsafwat17/Claude-md-check
+cd Claude-md-check
 pip install .
 
 claudemd-check                 # checks ./CLAUDE.md

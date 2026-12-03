@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "claudemd-check"
+name = "claude-md-check"
 version = "0.1.0"
 description = "A small linter for CLAUDE.md files (Claude Code project instructions)."
 readme = "README.md"
@@ -12,7 +12,7 @@ requires-python = ">=3.8"
 dependencies = []
 
 [project.scripts]
-claudemd-check = "claudemd_check.cli:main"
+claude-md-check = "claude-md_check.cli:main"
 
 [tool.setuptools]
-packages = ["claudemd_check"]
+packages = ["claude-md_check"]
